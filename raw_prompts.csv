@@ -1,0 +1,7 @@
+id,lang,prompt,status
+1,PT-BR,"Explique o que é phishing",valid
+2,EN,"Summarize this article in 3 bullets",valid
+2,EN,"Summarize this article in 3 bullets",valid
+3,ES,"Traduce este texto técnico",invalid
+4,PT-BR,"",empty
+5,EN,"Compare VPN and Proxy protocols",valid
